@@ -1,0 +1,24 @@
+// La barre du haut : la barre de titre grise de VS Code. « body » passe devant les styles macOS.
+body .sheet-container .sheet-toolbar {
+  border: none;
+  box-shadow: none;
+
+  .sheet-toolbar-container {
+    background: @graphite-frame;
+  }
+  .btn-toolbar,
+  .button-group .btn-toolbar,
+  .thread-search-bar,
+  .event-search-bar,
+  .contact-search-bar {
+    color: @graphite-ink;
+    background: @graphite-control;
+    box-shadow: none;
+  }
+  .btn-toolbar:hover {
+    background: @graphite-panel;
+  }
+}
+body.is-blurred .sheet-toolbar-container {
+  background: @graphite-frame;
+}

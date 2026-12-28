@@ -1,0 +1,40 @@
+// Ces règles ne valent que si les pins sont affichés : si le plugin ne se charge pas, le menu
+// d'origine de Mailspring revient.
+.column-RootSidebar:has(.account-pins) {
+  .account-switcher,
+  .account-sidebar-sections > :first-child .heading {
+    display: none;
+  }
+  .account-sidebar {
+    margin: 0;
+  }
+  .account-sidebar-sections {
+    display: block;
+    padding: 0 8px;
+  }
+  .outline-view .item {
+    height: @pins-row-height;
+    border-radius: @pins-row-radius;
+  }
+}
+
+// La sidebar prend la couleur du compte ouvert.
+.column-RootSidebar:has(.account-pins.tinted) {
+  .account-sidebar,
+  .notifications,
+  .sidebar-activity {
+    background-image: linear-gradient(@pins-tint, @pins-tint);
+  }
+  .notifications {
+    box-shadow: none;
+  }
+  .account-sidebar-sections,
+  .outline-view,
+  .outline-view .item:not(.selected) {
+    background-color: transparent !important; // Taiga force un fond blanc
+  }
+  .outline-view .item.selected {
+    color: @pins-ink;
+    background: @pins-selected-row;
+  }
+}

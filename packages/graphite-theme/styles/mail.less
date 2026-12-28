@@ -1,0 +1,42 @@
+// Liste et lecture des mails.
+
+.thread-list .list-item:not(.unread, .selected, .focused),
+.contact-list .list-item:not(.selected, .focused) {
+  color: @graphite-ink-muted;
+}
+
+.thread-list .list-item.unread:not(.focused) .participants {
+  color: @graphite-blue-bright;
+}
+
+// Des icônes dessinées en noir pour un fond clair.
+.thread-icon:not(.thread-icon-unread, .thread-icon-star),
+.thread-list .list-item .draft-icon,
+.list-column-HoverActions .action,
+img.content-dark,
+img.content-light {
+  filter: invert(100%);
+}
+
+#message-list {
+  background: @graphite-editor;
+}
+#message-list .message-item-wrap .message-item-white-wrap {
+  border-radius: @graphite-panel-radius;
+  background: @graphite-panel;
+  box-shadow: none;
+}
+
+.thread-list .list-item.thread-list-reminder-item {
+  background-color: #34293a;
+}
+.send-reminders-header {
+  color: lighten(@graphite-purple, 15%);
+  border-bottom: 1px solid fade(@graphite-purple, 40%);
+  background: #34293a;
+}
+
+.views-home,
+mailspring-workspace .activity-dashboard {
+  background-color: @graphite-editor;
+}

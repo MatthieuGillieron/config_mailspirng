@@ -1,0 +1,11 @@
+{
+  "name": "graphite-theme",
+  "displayName": "Graphite",
+  "version": "1.0.0",
+  "private": true,
+  "theme": "ui",
+  "description": "Gris graphite, panneaux séparés par un cadre gris clair, couleurs de mon VS Code.",
+  "engines": {
+    "mailspring": "*"
+  }
+}

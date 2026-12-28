@@ -1,0 +1,15 @@
+{
+  "name": "account-pins",
+  "displayName": "Account Pins",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Des pins à la place du menu des comptes, et une sidebar modifiable.",
+  "main": "./lib/main",
+  "syncInit": true,
+  "engines": {
+    "mailspring": "*"
+  },
+  "windowTypes": {
+    "default": true
+  }
+}

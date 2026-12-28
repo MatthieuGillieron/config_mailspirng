@@ -1,0 +1,43 @@
+.reset-button() {
+  margin: 0;
+  padding: 0;
+  border: none;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+}
+
+.centered() {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ellipsis() {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.icon-size(@size) {
+  .pin-icon {
+    width: @size;
+    height: @size;
+  }
+}
+
+.slim-scrollbar() {
+  overflow-y: auto;
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  &::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background: fade(@text-color, 25%);
+  }
+}

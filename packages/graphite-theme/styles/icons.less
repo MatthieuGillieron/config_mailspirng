@@ -1,0 +1,27 @@
+// Une couleur de syntaxe par dossier. La clé est le nom du fichier d'icône de Mailspring.
+@icon-colors: {
+  inbox: @graphite-blue-bright;
+  unread: @graphite-orange-bright;
+  starred: @graphite-yellow;
+  snoozed: @graphite-purple;
+  reminders: @graphite-teal;
+  important: @graphite-orange;
+  sent: @graphite-mint;
+  drafts: @graphite-ink;
+  archive: @graphite-green;
+  all: @graphite-ink-muted;
+  spam: @graphite-orange;
+  junk: @graphite-orange;
+  trash: @graphite-red;
+  tag: @graphite-purple;
+  label: @graphite-purple;
+  folder: @graphite-blue;
+  searchloupe: @graphite-teal;
+};
+
+each(@icon-colors, {
+  .outline-view .item .icon img.content-mask[src*='/@{key}@'],
+  .outline-view .item.selected .icon img.content-mask[src*='/@{key}@'] {
+    background-color: @value;
+  }
+});

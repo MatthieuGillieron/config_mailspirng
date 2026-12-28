@@ -1,0 +1,73 @@
+.icon-picker input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+}
+
+.icon-list {
+  height: 232px;
+  margin-top: 6px;
+  .slim-scrollbar();
+}
+
+.icon-category,
+.icon-empty {
+  padding: 8px 2px 4px;
+  color: @text-color-subtle;
+  font-size: 11px;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+
+  button {
+    .centered();
+    .icon-size(16px);
+    height: 30px;
+    border-radius: 7px;
+
+    &:hover {
+      background: fade(@text-color, 8%);
+    }
+    &.active {
+      background: fade(@text-color, 18%);
+    }
+  }
+}
+
+.pin-text-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 2px;
+  font-weight: 400;
+
+  input {
+    width: 58px;
+    height: 26px;
+    text-align: center;
+  }
+}
+
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 18px);
+  justify-content: space-between;
+  row-gap: 10px;
+  padding: 2px 4px 4px;
+
+  .account-pins-popover & button {
+    height: 18px;
+    border-radius: 50%;
+    background: var(--pin-color);
+
+    &.active {
+      box-shadow:
+        0 0 0 2px @background-primary,
+        0 0 0 4px var(--pin-color);
+    }
+  }
+}

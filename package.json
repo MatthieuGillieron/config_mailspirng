@@ -1,0 +1,25 @@
+{
+  "name": "config-mailspring",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Ma configuration Mailspring : pins de comptes façon Arc et thème Graphite.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "deploy": "node scripts/deploy.mjs",
+    "link": "node scripts/deploy.mjs --link",
+    "icons": "node scripts/build-icons.mjs",
+    "test": "node --test",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "lucide-static": "^1.96.0",
+    "prettier": "^3.10.3"
+  }
+}

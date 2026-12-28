@@ -1,0 +1,87 @@
+.row-editor {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 1px 2px;
+
+  input[type='checkbox'] {
+    flex-shrink: 0;
+    margin: 0;
+  }
+  input[type='text'] {
+    flex: 1;
+    min-width: 0;
+    height: 24px;
+    margin: 0;
+    padding: 0 6px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    color: inherit;
+    background: transparent;
+    box-shadow: none;
+    font-size: 13px;
+
+    &:hover,
+    &:focus {
+      background: fade(@text-color, 6%);
+    }
+    &:focus {
+      border-color: fade(@text-color, 30%);
+    }
+  }
+  &.off input[type='text'] {
+    opacity: 0.45;
+  }
+
+  .account-pins-popover & button {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    font-size: 16px;
+    line-height: 1;
+
+    &:hover {
+      background: fade(@text-color, 10%);
+    }
+  }
+}
+
+.add-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 6px 0 0;
+  padding: 8px;
+  border-radius: 8px;
+  background: fade(@text-color, 5%);
+
+  select,
+  input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 26px;
+    margin: 0;
+  }
+
+  .form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+  .account-pins-popover & button {
+    padding: 4px 10px;
+    border-radius: 6px;
+
+    &:hover {
+      background: fade(@text-color, 8%);
+    }
+    &.primary {
+      color: #fff;
+      background: var(--account-pins-color);
+    }
+    &:disabled {
+      opacity: 0.45;
+    }
+  }
+}

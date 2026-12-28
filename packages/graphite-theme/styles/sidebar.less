@@ -1,0 +1,23 @@
+// Réglages lus par le plugin account-pins : la sidebar reste grise, la couleur vient du pin actif.
+:root {
+  --account-pins-tint: 0%;
+  --account-pins-selected: @graphite-selection;
+}
+
+.outline-view .item.selected .name {
+  color: @graphite-yellow;
+}
+
+.sidebar-activity {
+  background-color: @graphite-panel;
+}
+
+.nav-rail .nav-rail-item {
+  &:hover {
+    background: @graphite-line;
+  }
+  &.active {
+    background: @graphite-selection;
+    box-shadow: none;
+  }
+}

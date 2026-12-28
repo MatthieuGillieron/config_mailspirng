@@ -1,0 +1,54 @@
+// Les panneaux posés sur un cadre gris clair, comme dans VS Code.
+
+@sidebars: ~'.column-RootSidebar, .column-CalendarSidebar, .column-ContactsSidebar, .column-PreferencesSidebar, .column-MessageListSidebar';
+
+body .sheet-container .sheet,
+body .sheet-container .sheet > div,
+body .sheet-container .nav-rail-frame {
+  background: @graphite-frame;
+}
+
+.nav-rail-content {
+  margin: 0 @graphite-frame-gap @graphite-frame-gap 0;
+  border: none;
+  border-radius: 0;
+  background: @graphite-frame;
+}
+
+.nav-rail {
+  box-sizing: border-box;
+  margin: 0 @graphite-frame-gap @graphite-frame-gap;
+  padding-top: 8px;
+  border-radius: @graphite-panel-radius;
+  background: @graphite-panel;
+}
+
+.sheet > div > [class^='column-'] {
+  overflow: hidden;
+  border: none;
+  border-radius: @graphite-panel-radius;
+  background: @graphite-editor;
+}
+.sheet > div > [class^='column-']:is(@{sidebars}) {
+  background: @graphite-panel;
+}
+
+// L'écart entre deux panneaux laisse voir le cadre.
+.sheet > div > [class^='column-'] + [class^='column-'] {
+  margin-left: @graphite-frame-gap;
+}
+
+// La poignée reste dans son panneau, et le cadre remplace son trait.
+.sheet .flexbox-handle-horizontal {
+  &.flexbox-handle-right {
+    right: 0;
+    padding: 0;
+  }
+  &.flexbox-handle-left {
+    left: 0;
+    padding: 0;
+  }
+  div {
+    box-shadow: none;
+  }
+}

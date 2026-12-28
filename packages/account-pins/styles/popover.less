@@ -1,0 +1,60 @@
+.account-pins-popover {
+  position: fixed;
+  z-index: 10000;
+  box-sizing: border-box;
+  width: 264px;
+  max-height: calc(~'100vh - 16px');
+  padding: 10px;
+  .slim-scrollbar();
+  border: 1px solid fade(@text-color, 14%);
+  border-radius: 12px;
+  color: @text-color;
+  background: @background-primary;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  font-size: 13px;
+
+  button {
+    .reset-button();
+  }
+}
+
+.pop-title {
+  .ellipsis();
+  margin: 2px 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pop-separator {
+  margin: 8px 0;
+  border-top: 1px solid fade(@text-color, 12%);
+}
+
+.pop-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 4px 2px;
+  font-weight: 400;
+
+  input {
+    flex-shrink: 0;
+    margin: 0;
+  }
+  span {
+    .ellipsis();
+  }
+}
+
+.account-pins-popover .pop-action {
+  display: block;
+  width: 100%;
+  padding: 5px 6px;
+  border-radius: 6px;
+  text-align: left;
+
+  &:hover {
+    background: fade(@text-color, 8%);
+  }
+}

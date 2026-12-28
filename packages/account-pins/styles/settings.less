@@ -1,0 +1,16 @@
+// Les réglages de style. Relance Mailspring après un changement.
+@pins-height: 38px;
+@pins-radius: 10px;
+@pins-gap: 6px;
+@pins-row-height: 30px;
+@pins-row-radius: 8px;
+
+// Un thème peut changer ces deux valeurs, voir graphite-theme/styles/sidebar.less.
+@pins-tint-strength: ~'var(--account-pins-tint, 14%)';
+@pins-selected-row: ~'var(--account-pins-selected, color-mix(in srgb, var(--account-pins-color) 24%, transparent))';
+
+// La couleur de texte de la sidebar, posée par lib/pins/sidebar-colors.js.
+@pins-ink: ~'var(--account-pins-ink, currentColor)';
+@pins-ink-soft: ~'color-mix(in srgb, var(--account-pins-ink, currentColor) 10%, transparent)';
+@pins-ink-hover: ~'color-mix(in srgb, var(--account-pins-ink, currentColor) 18%, transparent)';
+@pins-tint: ~'color-mix(in srgb, var(--account-pins-color) @{pins-tint-strength}, transparent)';
